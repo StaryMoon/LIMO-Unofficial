@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the original paper."
+title: "LIMO: Less is More for Reasoning"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Minghao
+repository-code: "https://github.com/StaryMoon/LIMO-Unofficial"
+license: MIT
+preferred-citation:
+  type: article
+  title: "LIMO: Less is More for Reasoning"
+  authors:
+    - family-names: Ye
+      given-names: Yixin
+    - family-names: Huang
+      given-names: Zhen
+    - family-names: Xiao
+      given-names: Yang
+    - family-names: Chern
+      given-names: Ethan
+    - family-names: Xia
+      given-names: Shijie
+    - family-names: Liu
+      given-names: Pengfei
+  journal: "arXiv preprint arXiv:2502.03387"
+  year: 2025
+  url: "https://arxiv.org/abs/2502.03387"
