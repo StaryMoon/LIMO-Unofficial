@@ -14,6 +14,26 @@
 
 > This is an **unofficial** implementation maintained by [@StaryMoon](https://github.com/StaryMoon). If this repository helps your reading, reproduction, or course project, please consider giving it a star and following my GitHub profile.
 
+## Paper / Project Preview
+
+<p align="center">
+  <img src="assets/paper-preview.png" alt="LIMO-Unofficial paper or project page preview" width="900">
+</p>
+
+<sub>Image source: public paper/project page screenshot, [Paper](https://arxiv.org/abs/2502.03387). Captured/organized on 2026-07-02. This repository is unofficial and is not affiliated with the paper authors.</sub>
+
+## At a Glance
+
+| Item | Details |
+|---|---|
+| Paper | LIMO: Less is More for Reasoning |
+| Venue / Source | Reasoning Data / arXiv 2025 |
+| Focus | This repository organizes a PyTorch implementation for LIMO: Less is More for Reasoning, focusing on data-efficient reasoning with small curated demonstrations. The codebase is... |
+| Repository type | Unofficial PyTorch reproduction starter |
+| Local entry point | `python scripts/smoke_test.py` |
+
+
+
 ## News
 
 - **2026-06-10**: Initial public release with official-style project structure, citation metadata, configuration, PyTorch interfaces, and smoke test.
